@@ -87,3 +87,9 @@ const studentDetails = student.getDetails();
 console.log(studentDetails);
 
 
+// Problem 7 intersction with 2 number arrays
+function getIntersection(arr1: number[], arr2: number[]): number[] {
+    return arr1.filter((value) => arr2.includes(value));
+}
+const intersectionElements = getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]);
+console.log(intersectionElements);
