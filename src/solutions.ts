@@ -36,3 +36,24 @@ function getProperty<T, K extends keyof T>(obj: T, key: K): T[K] {
 const user = { id: 1, name: "John Doe", age: 21 };
 console.log(getProperty(user, "name"));
 
+// Problem 5 interface and type intersection with book example
+interface Book {
+    title: string;
+    author: string;
+    publishedYear: number;
+}
+interface ReadableBook extends Book {
+    isRead: boolean;
+}
+
+function toggleReadStatus(book: Book): Book & ReadableBook {
+    return {
+        ...book,
+        isRead: true,
+    };
+}
+const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 };
+const readBook = toggleReadStatus(myBook);
+console.log(readBook);
+
+
