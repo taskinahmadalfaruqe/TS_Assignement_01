@@ -5,3 +5,11 @@ function filterEvenNumbers(numbers: number[]): number[] {
 const evenNumbers = filterEvenNumbers([1, 2, 3, 4, 5, 6]);
 console.log(evenNumbers);
 
+// Problem 2 reverse a string
+function reverseString(input: string): string {
+    return input.split("").reverse().join("");
+}
+const reversed = reverseString("typescript");
+console.log(reversed);
+
+
