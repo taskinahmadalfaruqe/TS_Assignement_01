@@ -13,3 +13,19 @@ const reversed = reverseString("typescript");
 console.log(reversed);
 
 
+// Problem 3 Find String or Number
+type StringOrNumber = string | number;
+
+function checkType(value: StringOrNumber): string {
+    if (typeof value === "string") {
+        return "String";
+    }
+    return "Number";
+}
+
+const stringCheck = checkType("Hello");
+const numberCheck = checkType(42);
+console.log(stringCheck);
+console.log(numberCheck);
+
+
