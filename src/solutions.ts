@@ -29,3 +29,10 @@ console.log(stringCheck);
 console.log(numberCheck);
 
 
+// Problem 4 generic function withobject and key
+function getProperty<T, K extends keyof T>(obj: T, key: K): T[K] {
+    return obj[key];
+}
+const user = { id: 1, name: "John Doe", age: 21 };
+console.log(getProperty(user, "name"));
+
